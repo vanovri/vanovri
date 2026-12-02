@@ -3,8 +3,8 @@
 Electrical Engineering graduate (S.T., Diponegoro University, GPA 3.43/4.00) and **Electrical Staff Intern at PT Denki Engineering** (MagangHub Kemnaker Batch 3, since Nov 2026), based in Bekasi, Indonesia. I build zero-wrapper **Rust/WebAssembly systems engines**, **4 GB VRAM AI/ML pipelines**, **deterministic CAD & security verification toolkits**, and **STM32/DSP embedded software**. Every benchmark links directly to reproducible tests, CI runs, and machine-readable JSON ledgers.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ardhyanovri.my.id-0B5FC4?style=flat-square)](https://ardhyanovri.my.id)
-[![Live WASM Labs](https://img.shields.io/badge/Rust_WASM_Labs-6%2F6_VERIFIED_LIVE-0B6B46?style=flat-square)](https://ardhyanovri.my.id/labs)
-[![Curated Projects](https://img.shields.io/badge/Curated_Cards-20_(65_Indexed)-111317?style=flat-square)](https://ardhyanovri.my.id/projects)
+[![Live WASM Labs](https://img.shields.io/badge/Rust_WASM_Labs-7%2F7_VERIFIED_LIVE-0B6B46?style=flat-square)](https://ardhyanovri.my.id/labs)
+[![Curated Projects](https://img.shields.io/badge/Curated_Cards-20_(66_Indexed)-111317?style=flat-square)](https://ardhyanovri.my.id/projects)
 [![CI Status](https://img.shields.io/badge/Flagship_CI-GREEN-0B6B46?style=flat-square)](https://github.com/vanovri?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fdhya-0A66C2?style=flat-square)](https://www.linkedin.com/in/dhya/)
 
@@ -12,10 +12,11 @@ Electrical Engineering graduate (S.T., Diponegoro University, GPA 3.43/4.00) and
 
 ## Try Live in Your Browser (Zero Install, COOP/COEP Isolated)
 
-All **6 pure-Rust systems engines** (`58` crates, `136,617` Rust LOC, `v1.0.0-verified-live`) run directly inside your browser via WebAssembly at **[ardhyanovri.my.id/labs](https://ardhyanovri.my.id/labs)** with SHA-256 verified telemetry manifests:
+All **7 pure-Rust systems engines** (`61` crates, `142,077` Rust LOC, `v1.0.0-verified-live`) run directly inside your browser via WebAssembly at **[ardhyanovri.my.id/labs](https://ardhyanovri.my.id/labs)** with SHA-256 verified telemetry manifests:
 
 | Live Studio | Engine Domain | Verified Canonical Metric | Launch Live | Source Repo |
 | --- | --- | --- | --- | --- |
+| **VoltKernel** | Industrial Power Systems, Custom Topology & IEC 60617 CAD | `64,662` Polar NR solves/s (`15.46 us`), `1,000/1,000` invariants, `12/12` Python oracle (`7 mW` residual), `0` deps, `#![forbid(unsafe_code)]` (`386.89 KB` WASM) | [Open Studio](https://ardhyanovri.my.id/labs/volt-kernel) | [`volt-kernel`](https://github.com/vanovri/volt-kernel) |
 | **KronosLOB** | Lock-Free L3 Matching Engine & FIX/ITCH/OUCH | `4,135,087 orders/s`, `206 ns` p50 / `616 ns` p99, `87 ns` cancel, `0` hot-path allocs (`381.98 KB` WASM) | [Open Studio](https://ardhyanovri.my.id/labs/kronos) | [`kronos-lob`](https://github.com/vanovri/kronos-lob) |
 | **VectraDB** | Vectorized Columnar OLAP SQL & PGWire v3 | `22/22` TPC-H vs SQLite (`SF=0.01`), `6.96x` comp, `261.53 ms` geomean, `25,000` SQLsmith (`2,035.14 KB` WASM) | [Open Studio](https://ardhyanovri.my.id/labs/vectradb) | [`vectradb`](https://github.com/vanovri/vectradb) |
 | **AegisBox** | Linux Micro-Sandbox (`userfaultfd` CoW + cBPF) | `0.009 ms` p50 CoW restore (`867.09x`), `97.77%` PSS savings, `44/44` red-team + `100k` fuzz (`326.52 KB` WASM) | [Open Studio](https://ardhyanovri.my.id/labs/aegis) | [`aegis-box`](https://github.com/vanovri/aegis-box) |
@@ -48,4 +49,4 @@ All **6 pure-Rust systems engines** (`58` crates, `136,617` Rust LOC, `v1.0.0-ve
 - **Constrained-VRAM AI/ML:** PyTorch CUDA (4 GB GTX 1650 Ti, selective FP16/FP32), 14-Band HDF5 Geospatial ResUNet, 1D Biosignal DSP Bi-LSTM, 3D Sparse Transformers, Differentiable 4-Qubit QNN, Pure NumPy INT4/GPTQ-lite, PEFT LoRA, ONNX INT8, MCP Security Guardrails.
 - **Electrical & Embedded Engineering:** Electrical Staff Intern at **PT Denki Engineering** (MagangHub Kemnaker Batch 3, Nov 2026 - present); prior internship exposure to airport UPS/converter systems & protection relays at **PT Angkasa Pura Indonesia (Soekarno-Hatta Int'l Airport, Jul - Aug 2025)**; undergraduate **STM32F411CEU6** EMG acquisition & Butterworth Biquad IIR DSP thesis ([scope breakdown](https://ardhyanovri.my.id/projects/emg-thesis)); **ISAST 2026 Honorable Mention, Finalist Rank 8** with [Nusantara SolarWing](https://github.com/vanovri/nusantara-solarwing) ([certificate](https://ardhyanovri.my.id/credentials#nusasentinel-isast-2026)).
 
-> Browse all **20 curated gallery cards** (`9` flagships + `11` collections organizing `65` indexed projects, `81` GitHub repositories = `74` public + `7` private) at **[ardhyanovri.my.id/projects](https://ardhyanovri.my.id/projects)**. All public metrics reflect measured test suites and JSON telemetry ledgers verified on **2 December 2026**.
+> Browse all **20 curated gallery cards** (`9` flagships + `11` collections organizing `66` indexed projects, `82` GitHub repositories = `75` public + `7` private) at **[ardhyanovri.my.id/projects](https://ardhyanovri.my.id/projects)**. All public metrics reflect measured test suites and JSON telemetry ledgers verified on **2 December 2026**.
